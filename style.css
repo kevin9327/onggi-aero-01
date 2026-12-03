@@ -359,8 +359,8 @@ img {
 
 .callout-list li {
   display: grid;
-  grid-template-columns: 74px 1fr;
-  gap: 16px;
+  grid-template-columns: 104px 1fr;
+  gap: 18px;
   padding: 14px 0;
   border-top: 1px solid var(--rule);
 }
